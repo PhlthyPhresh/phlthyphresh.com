@@ -27,3 +27,9 @@ body{background-color:var(--wall);background-image:linear-gradient(var(--grid-in
 .pay .get{margin-top:0;font-family:Nunito Variable,DM Sans Variable,sans-serif;font-size:19px;font-weight:900}
 .pay .get span{margin-left:.15em;font-family:DM Sans Variable,system-ui,sans-serif;font-size:.8em;font-weight:700}
 .pay+.ways{margin-top:4px}
+/* Cash App price stickers, Dec 2026 */
+a.price{text-decoration:none;transition:transform var(--detent)}
+a.price:focus-visible{transform:translate3d(0,-2px,0)}
+@media (hover:hover){a.price:hover{transform:translate3d(0,-2px,0)}}
+a.price:active{transform:none}
+@media (prefers-reduced-motion:reduce){a.price{transition:none}a.price:hover,a.price:focus-visible{transform:none}}
