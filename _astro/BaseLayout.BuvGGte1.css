@@ -22,3 +22,8 @@ body{background-color:var(--wall);background-image:linear-gradient(var(--grid-in
 .sheet li a:hover,.sheet li a:focus-visible,.full:hover,.full:focus-visible,.get:hover,.get:focus-visible,.poster footer a:hover,.poster footer a:focus-visible,.end a:hover,.end a:focus-visible{transform:none}
 .roadmap>div:before{animation:none}
 }
+/* Lunch link, Dec 2026 */
+.pay{flex-wrap:wrap;gap:10px;display:flex}
+.pay .get{margin-top:0;font-family:Nunito Variable,DM Sans Variable,sans-serif;font-size:19px;font-weight:900}
+.pay .get span{margin-left:.15em;font-family:DM Sans Variable,system-ui,sans-serif;font-size:.8em;font-weight:700}
+.pay+.ways{margin-top:4px}
