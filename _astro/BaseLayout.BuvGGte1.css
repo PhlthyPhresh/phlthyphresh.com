@@ -34,3 +34,4 @@ body{background-color:var(--wall);background-image:linear-gradient(var(--grid-in
 .bio dt{font-weight:700}
 .bio .slot{background:var(--card);border:2px dashed #cdbfb0;border-radius:clamp(10px,1vw,16px);aspect-ratio:4/5;color:var(--soft);grid-column:8/13;place-items:center;font-style:italic;display:grid}
 @media (width<=860px){.bio{grid-template-columns:minmax(0,1fr)}.bio>*{grid-column:1/-1!important}.bio .slot{aspect-ratio:4/3}.bio dl div{grid-template-columns:minmax(0,1fr);gap:2px}}
+.pay+.ways{margin-top:4px}
